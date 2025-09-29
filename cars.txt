@@ -1,0 +1,12 @@
+1.
+Brand Name : Maruti Suzuki
+Model : Swift
+Body Type : Hatchback
+2.
+Brand Name : Tata
+Model : Harrier
+Body Type : Compact SUV
+3.
+Brand Name : Hyundai
+Model : Aura
+Body Type : Sedan
